@@ -1,0 +1,83 @@
+
+{
+  "id": 2064693965,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation": "uuuu",
+    "edtf:inception": "uuuu",
+    "geom:area": 0.0,
+    "geom:area_square_m": 0.0,
+    "geom:bbox": "70.3400,28.2942,70.3400,28.2942",
+    "geom:latitude": 28.2942,
+    "geom:longitude": 70.3400,
+    "gn:admin1_code": "04",
+    "gn:asciiname": "Chak 92/P",
+    "gn:country_code": "PK",
+    "gn:dem": 85,
+    "gn:feature_class": "P",
+    "gn:feature_code": "PPL",
+    "gn:geonameid": 1163829,
+    "gn:latitude": 28.2942,
+    "gn:longitude": 70.3400,
+    "gn:modification_date": "2012-01-17",
+    "gn:name": "Chak 92/P",
+    "gn:population": 0,
+    "gn:timezone": "Asia/Karachi",
+    "iso:country": "PK",
+    "lbl:bbox": "70.3200,28.2742,70.3600,28.3142",
+    "lbl:max_zoom": 18.0,
+    "lbl:min_zoom": 13.5,
+    "mz:hierarchy_label": 1,
+    "mz:is_current": 1,
+    "mz:min_zoom": 12.0,
+    "name:und_x_variant": [
+      "Tarechri",
+      "Trechari"
+    ],
+    "src:geom": "geonames",
+    "wof:belongsto": [
+      102191569,
+      85632659,
+      85675753,
+      1108692357
+    ],
+    "wof:breaches": [],
+    "wof:concordances": {
+      "gn:id": 1163829
+    },
+    "wof:country": "PK",
+    "wof:hierarchy": [
+      {
+        "continent_id": 102191569,
+        "country_id": 85632659,
+        "county_id": 1108692357,
+        "locality_id": 2064693965,
+        "region_id": 85675753
+      }
+    ],
+    "wof:id": 2064693965,
+    "wof:lastmodified": 1796774400,
+    "wof:name": "Chak 92/P",
+    "wof:parent_id": 1108692357,
+    "wof:placetype": "locality",
+    "wof:repo": "whosonfirst-data-admin-pk",
+    "wof:superseded_by": [],
+    "wof:supersedes": [
+      1225867945
+    ],
+    "wof:tags": []
+  },
+  "bbox": [
+    70.3400,
+    28.2942,
+    70.3400,
+    28.2942
+  ],
+  "geometry": {
+    "coordinates": [
+      70.3400,
+      28.2942
+    ],
+    "type": "Point"
+  }
+}
